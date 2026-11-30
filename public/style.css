@@ -531,7 +531,37 @@ footer {
     height: 12px;
     border-radius: 3px;
 }
+/* About Page */
 
+.about-page {
+    max-width: 1000px;
+    margin: 60px auto;
+    padding: 20px;
+    text-align: center;
+}
+
+.about-page h1 {
+    font-size: 42px;
+    color: #1e293b;
+    margin-bottom: 20px;
+}
+
+.about-page p {
+    color: #64748b;
+    line-height: 1.8;
+}
+
+.about-card {
+    background: white;
+    padding: 30px;
+    margin: 25px 0;
+    border-radius: 15px;
+}
+
+.about-card h2 {
+    color: #1e293b;
+    margin-bottom: 15px;
+}
 @media (max-width: 500px) {
 
     .github-input-group {

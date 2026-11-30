@@ -137,6 +137,16 @@ app.get('/', (req, res) => {
     res.sendFile(path.join(__dirname, 'public', 'home.html'));
 });
 
+// About Page - NEW
+app.get('/about', (req, res) => {
+    res.sendFile(path.join(__dirname, 'public', 'about.html'));
+});
+
+// Redirect about.html to About Page - NEW
+app.get('/about.html', (req, res) => {
+    res.redirect('/about');
+});
+
 // Google Sign In
 app.get('/auth/google',
     passport.authenticate('google', {

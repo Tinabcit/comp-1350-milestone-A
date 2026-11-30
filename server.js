@@ -137,7 +137,7 @@ app.get('/', (req, res) => {
     res.sendFile(path.join(__dirname, 'public', 'home.html'));
 });
 
-// About Page - NEW
+// About Page - New Task
 app.get('/about', (req, res) => {
     res.sendFile(path.join(__dirname, 'public', 'about.html'));
 });
@@ -146,6 +146,17 @@ app.get('/about', (req, res) => {
 app.get('/about.html', (req, res) => {
     res.redirect('/about');
 });
+
+// Features Page - New Task
+app.get('/features', (req, res) => {
+    res.sendFile(path.join(__dirname, 'public', 'about.html'));
+});
+
+// Redirect about.html to About Page - NEW
+app.get('/features.html', (req, res) => {
+    res.redirect('/about');
+});
+
 
 // Google Sign In
 app.get('/auth/google',

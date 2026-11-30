@@ -282,7 +282,7 @@ h1, h2, h3 {
 
 .google-account {
     position: absolute;
-    top: 0;
+    top: 10;
     right: 0;
     background-color: var(--card-bg);
     color: var(--text-color);
@@ -291,6 +291,7 @@ h1, h2, h3 {
     min-width: 180px;
     max-width: 230px;
     box-shadow: 0 4px 15px var(--shadow-color);
+
 }
 
 .account-info {

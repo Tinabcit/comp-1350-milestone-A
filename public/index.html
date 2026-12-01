@@ -18,28 +18,43 @@
 </head>
 <body class="dashboard-page">
 
+    <!-- Navigation Bar -->
     <nav class="navbar">
+
         <a href="/notes" class="logo">📝 NoteSpace</a>
-        <span>My Workspace</span>
-        <button id="themeToggle" class="theme-toggle">
-            🌙 Dark Mode
-        </button>
-    </nav>
-    <!-- Google Account Top Right -->
-    <div class="google-account">
-        <div class="account-info">
-            <div class="account-avatar">G</div>
-                <div class="account-details">
-                    <h3 id="welcomeMessage">Welcome!</h3>
-                    <p>Google Account</p>
-                </div>
-            </div>
-        <form action="/logout" method="POST">
-            <button type="submit" class="logout-button">
-                Log Out
+
+        <span class="workspace-title">My Workspace</span>
+
+        <div class="nav-actions">
+
+            <button id="themeToggle" class="theme-toggle">
+                🌙 Dark Mode
             </button>
-        </form>
-    </div>
+
+            <!-- Google Account -->
+            <div class="google-account">
+
+                <div class="account-info">
+                    <div class="account-avatar">G</div>
+
+                    <div class="account-details">
+                        <h3 id="welcomeMessage">Welcome!</h3>
+                        <p>Google Account</p>
+                    </div>
+                </div>
+
+                <form action="/logout" method="POST">
+                    <button type="submit" class="logout-button">
+                        Log Out
+                    </button>
+                </form>
+
+            </div>
+
+        </div>
+
+    </nav>
+
     <main>
 
         <!-- Dashboard Header -->
@@ -50,19 +65,21 @@
                 <p>Capture your ideas, stay organized.</p>
             </div>
 
-            
-
         </header>
 
         <!-- Add Note -->
         <section class="note-section">
+
             <h2>✏️ Add a Note</h2>
+
             <p class="section-description">
                 Write down something important.
             </p>
 
             <form id="noteForm">
+
                 <label for="noteTitle">Note Title</label>
+
                 <input
                     type="text"
                     id="noteTitle"
@@ -71,6 +88,7 @@
                 >
 
                 <label for="noteContent">Note Content</label>
+
                 <textarea
                     id="noteContent"
                     placeholder="Write your thoughts here..."
@@ -80,29 +98,39 @@
                 <button type="submit" id="saveButton">
                     + Add Note
                 </button>
+
             </form>
+
         </section>
 
         <!-- Saved Notes -->
         <section class="note-section">
+
             <h2>📚 Saved Notes</h2>
+
             <p class="section-description">
                 View and manage your notes.
             </p>
 
             <div id="notesList"></div>
+
         </section>
 
+        <!-- GitHub Contributions -->
+        <section class="note-section github-section">
 
-       <section class="note-section github-section">
-            <h2></h2>GitHub Contributions</h2>
+            <h2>GitHub Contributions</h2>
 
-            <p class="section-description"> Enter your GitHub username and see your contributions.</p>
+            <p class="section-description">
+                Enter your GitHub username and see your contributions.
+            </p>
 
             <form id="githubForm" class="github-form">
+
                 <label for="githubUsername">GitHub Username</label>
 
                 <div class="github-input-group">
+
                     <input
                         type="text"
                         id="githubUsername"
@@ -113,13 +141,16 @@
                     <button type="submit" id="githubButton">
                         Load Contributions
                     </button>
+
                 </div>
+
             </form>
 
             <p id="githubStatus" class="github-status"></p>
 
             <div id="github-calendar"></div>
-    </section>
+
+        </section>
 
     </main>
 
@@ -129,3 +160,7 @@
 
 </body>
 </html>
+
+
+
+CSS

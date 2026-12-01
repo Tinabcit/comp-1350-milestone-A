@@ -248,7 +248,7 @@ h1, h2, h3 {
 
 
 .dashboard-page main {
-    max-width: 950px;
+    max-width: 1000px;
     margin: 0 auto;
     padding: 25px 20px 50px;
 }
@@ -331,6 +331,7 @@ h1, h2, h3 {
     padding: 28px;
     margin-top: 25px;
     border-radius: 14px;
+    border: 1px solid var(--border-color);
     box-shadow: 0 4px 20px var(--shadow-color);
 }
 
@@ -620,46 +621,67 @@ footer {
     }
 
 }
-/* Dashboard navigation */
+/* Dashboard Navigation */
 .dashboard-page .navbar {
-    gap: 20px;
     padding: 16px 30px;
+    gap: 20px;
     flex-wrap: wrap;
 }
+
 .workspace-title {
     color: var(--muted-color);
     font-size: 15px;
 }
+
 .nav-actions {
     display: flex;
     align-items: center;
-    gap: 16px;
+    justify-content: flex-end;
+    gap: 15px;
+    margin-left: auto;
 }
+
 .nav-actions .theme-toggle {
     margin: 0;
     white-space: nowrap;
 }
+
 .theme-toggle:hover {
     background-color: var(--secondary-bg);
 }
+
 @media (max-width: 1000px) {
-    .workspace-title { display: none; }
+    .workspace-title {
+        display: none;
+    }
 }
+
 @media (max-width: 700px) {
+    .dashboard-page .navbar {
+        padding: 20px;
+    }
+
     .nav-actions {
         flex-wrap: wrap;
         justify-content: center;
         width: 100%;
+        margin-left: 0;
     }
+
     .google-account {
         width: auto;
         max-width: 100%;
         flex-wrap: wrap;
         justify-content: center;
     }
-    .dashboard-header { padding: 20px 0 0; }
 }
+
 @media (max-width: 500px) {
-    #saveButton { width: 100%; }
-    .dashboard-page main { padding: 15px 15px 30px; }
+    #saveButton {
+        width: 100%;
+    }
+
+    .dashboard-page main {
+        padding: 15px 15px 30px;
+    }
 }

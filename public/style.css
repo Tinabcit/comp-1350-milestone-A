@@ -246,6 +246,7 @@ h1, h2, h3 {
 
 /* Dashboard Layout */
 
+
 .dashboard-page main {
     max-width: 950px;
     margin: 0 auto;
@@ -253,12 +254,10 @@ h1, h2, h3 {
 }
 
 .dashboard-header {
-    position: relative;
-    min-height: 180px;
     display: flex;
     justify-content: center;
-    align-items: flex-start;
-    padding-top: 30px;
+    align-items: center;
+    padding: 25px 0 10px;
 }
 
 /* Center Dashboard Heading */
@@ -281,17 +280,12 @@ h1, h2, h3 {
 /* Google Account Top Right */
 
 .google-account {
-    position: absolute;
-    top: 20px;
-    right: 20px;
-    background-color: var(--card-bg);
+    position: static;
+    display: flex;
+    align-items: center;
+    gap: 15px;
     color: var(--text-color);
-    padding: 15px;
-    border-radius: 12px;
-    min-width: 180px;
-    max-width: 230px;
-    box-shadow: 0 4px 15px var(--shadow-color);
-
+    min-width: 0;
 }
 
 .account-info {
@@ -410,10 +404,11 @@ button:hover {
 /* Log Out Button */
 
 .logout-button {
-    width: 100%;
+    width: auto;
     background-color: var(--logout-bg);
     color: var(--logout-color);
-    margin-top: 12px;
+    margin: 0;
+    white-space: nowrap;
 }
 
 .logout-button:hover {
@@ -582,57 +577,6 @@ footer {
     }
 }
 
-.github-section {
-    overflow: hidden;
-}
-
-.github-form {
-    margin-bottom: 15px;
-}
-
-.github-input-group {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-}
-
-.github-input-group input {
-    flex: 1;
-    min-width: 0;
-}
-
-.github-input-group button {
-    margin-top: 0;
-    white-space: nowrap;
-}
-
-.github-button:disabled,
-.github-input-group button:disabled {
-    opacity: 0.6;
-    cursor: not-allowed;
-}
-
-.github-status {
-    color: #64748b;
-    font-size: 13px;
-    margin: 15px 0;
-}
-
-#github-calendar {
-    display: grid;
-    grid-auto-flow: column;
-    grid-template-rows: repeat(7, 12px);
-    grid-auto-columns: 12px;
-    gap: 4px;
-    overflow-x: auto;
-    padding: 10px;
-}
-
-.contribution-day {
-    width: 12px;
-    height: 12px;
-    border-radius: 3px;
-}
 /* About Page */
 
 .about-page {
@@ -644,24 +588,24 @@ footer {
 
 .about-page h1 {
     font-size: 42px;
-    color: #1e293b;
+    color: var(--text-color);
     margin-bottom: 20px;
 }
 
 .about-page p {
-    color: #64748b;
+    color: var(--muted-color);
     line-height: 1.8;
 }
 
 .about-card {
-    background: white;
+    background: var(--card-bg);
     padding: 30px;
     margin: 25px 0;
     border-radius: 15px;
 }
 
 .about-card h2 {
-    color: #1e293b;
+    color: var(--text-color);
     margin-bottom: 15px;
 }
 @media (max-width: 500px) {
@@ -675,4 +619,47 @@ footer {
         width: 100%;
     }
 
+}
+/* Dashboard navigation */
+.dashboard-page .navbar {
+    gap: 20px;
+    padding: 16px 30px;
+    flex-wrap: wrap;
+}
+.workspace-title {
+    color: var(--muted-color);
+    font-size: 15px;
+}
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+.nav-actions .theme-toggle {
+    margin: 0;
+    white-space: nowrap;
+}
+.theme-toggle:hover {
+    background-color: var(--secondary-bg);
+}
+@media (max-width: 1000px) {
+    .workspace-title { display: none; }
+}
+@media (max-width: 700px) {
+    .nav-actions {
+        flex-wrap: wrap;
+        justify-content: center;
+        width: 100%;
+    }
+    .google-account {
+        width: auto;
+        max-width: 100%;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .dashboard-header { padding: 20px 0 0; }
+}
+@media (max-width: 500px) {
+    #saveButton { width: 100%; }
+    .dashboard-page main { padding: 15px 15px 30px; }
 }

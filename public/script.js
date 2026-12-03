@@ -53,10 +53,12 @@ noteForm.addEventListener('submit', async (event) => {
         content: noteContent.value
     };
 
+    const isNewNote = editingId === null; 
+
     let url = '/api/notes';
     let method = 'POST';
 
-    if (editingId !== null) {
+    if (!isNewNote) {
         url = `/api/notes/${editingId}`;
         method = 'PUT';
     }
@@ -72,6 +74,10 @@ noteForm.addEventListener('submit', async (event) => {
     if (!response.ok) {
         alert('Could not save note.');
         return;
+    }
+
+    if (isNewNote) {
+        gtag('event', 'note_added');
     }
 
     noteForm.reset();
